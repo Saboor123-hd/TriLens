@@ -1,4 +1,7 @@
-TriLens – Multi-Agent AI Stress Tester
+Team Name: Arasto Dynamics
+Team Leader: Sayyed Masira Khalil
+Team Members: Sayyed Masira Khalil, Diya Bhattacharya, Sayyed Alsaboor Khalil
+Project Name: TriLens – Multi-Agent AI Stress Tester
 
 PROJECT DESCRIPTION
 TriLens is a multi-agent AI platform that evaluates ideas and proposed solutions through three specialized perspectives: Security, Technical Feasibility, and Market Viability.
